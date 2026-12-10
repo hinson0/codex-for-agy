@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="code" x1="28" y1="44" x2="80" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="76" y1="24" x2="108" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)" stroke="#475569" stroke-width="2"/>
+  <path d="M32 52L52 68L32 84" stroke="url(#code)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 84H86" stroke="url(#code)" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="90" cy="40" r="16" fill="url(#badge)" stroke="#0B1120" stroke-width="3"/>
+  <path d="M83.5 40.5L88 45L97 35.5" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

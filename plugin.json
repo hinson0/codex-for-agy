@@ -2,6 +2,7 @@
   "name": "codex-for-agy",
   "displayName": "Codex for AGY",
   "description": "Codex writes the code; Antigravity verifies, reviews, and ships. Zero-bloat skill plugin for structured Codex CLI delegation with cross-model diff review.",
+  "logo": "assets/logo.svg",
   "version": "0.1.0",
   "author": {
     "name": "hinson0",

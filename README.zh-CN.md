@@ -70,6 +70,8 @@ git clone https://github.com/hinson0/codex-for-agy.git ~/.gemini/config/plugins/
 ```text
 codex-for-agy/
 ├── plugin.json                         # Antigravity 插件清单
+├── assets/
+│   └── logo.svg                        # 适配深浅双主题的插件图标
 ├── README.md                           # 英文说明文档
 ├── README.zh-CN.md                     # 中文说明文档
 ├── LICENSE                             # MIT 开源协议

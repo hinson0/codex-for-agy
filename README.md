@@ -70,6 +70,8 @@ Because `disable-model-invocation: true` (`allow_implicit_invocation: false`) is
 ```text
 codex-for-agy/
 ├── plugin.json                         # Antigravity plugin manifest
+├── assets/
+│   └── logo.svg                        # Dual-theme plugin icon
 ├── README.md                           # English documentation
 ├── README.zh-CN.md                     # Chinese documentation
 ├── LICENSE                             # MIT License
