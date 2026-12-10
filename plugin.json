@@ -1,0 +1,20 @@
+{
+  "name": "codex-for-agy",
+  "displayName": "Codex for AGY",
+  "description": "Codex writes the code; Antigravity verifies, reviews, and ships. Zero-bloat skill plugin for structured Codex CLI delegation with cross-model diff review.",
+  "version": "0.1.0",
+  "author": {
+    "name": "hinson0",
+    "url": "https://github.com/hinson0"
+  },
+  "homepage": "https://github.com/hinson0/codex-for-agy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hinson0/codex-for-agy.git"
+  },
+  "suggestedPrompts": [
+    "Use codex-for-agy to fix the failing test and hand the diff back for review",
+    "Use codex-for-agy in read-only mode to trace the root cause of this bug",
+    "Use codex-for-agy to run a native Codex diff review against main"
+  ]
+}
