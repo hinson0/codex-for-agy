@@ -40,8 +40,7 @@ flowchart LR
 ### Option 1: `agy` CLI (Recommended)
 
 ```bash
-git clone https://github.com/hinson0/codex-for-agy.git
-agy plugin install ./codex-for-agy
+agy plugin install https://github.com/hinson0/codex-for-agy
 ```
 
 ### Option 2: Antigravity Desktop / IDE (Global Plugin)

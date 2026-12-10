@@ -40,8 +40,7 @@ flowchart LR
 ### 方式一：`agy` CLI（推荐）
 
 ```bash
-git clone https://github.com/hinson0/codex-for-agy.git
-agy plugin install ./codex-for-agy
+agy plugin install https://github.com/hinson0/codex-for-agy
 ```
 
 ### 方式二：Antigravity 客户端 / IDE（全局插件）
